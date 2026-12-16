@@ -19,7 +19,7 @@ author_profile: true
 .publications-list .archive__item-title { font-size: 1.1em; font-weight: normal; line-height: 1.25; margin: 0 0 0.25em; }
 .publications-list .archive__item-excerpt { font-size: 0.95em; line-height: 1.35; margin: 0.3em 0; }
 .publications-list .content-details > p { font-size: 0.95em; line-height: 1.35; margin: 0.3em 0; }
-.publications-list .publication-meta + p { font-size: 0.875em; }
+.publications-list .publication-meta + p { font-size: 0.875em; padding-top: 4px; }
 .publications-list .content-wrapper { display: flex; align-items: flex-start; }
 .publications-list .content-details { min-width: 0; }
 .publications-list .publication-meta { display: flex; flex-wrap: wrap; gap: 0.2em 0.65em; align-items: baseline; }
