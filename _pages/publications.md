@@ -14,7 +14,7 @@ author_profile: true
 <style>
 /* Publication card spacing */
 .publications-list .list__item { margin-bottom: 1.4em; }
-/* Align image top with title top (theme adds a top margin to the image) */
+/* Remove the theme’s top margin from publication teasers. */
 .publications-list .content-image { margin-top: 0; }
 .publications-list .archive__item-title { font-size: 1.1em; font-weight: normal; line-height: 1.25; margin: 0 0 0.25em; }
 .publications-list .archive__item-excerpt { font-size: 0.95em; line-height: 1.35; margin: 0.3em 0; }
@@ -27,7 +27,14 @@ author_profile: true
 .publications-list .content-wrapper { display: flex; align-items: flex-start; }
 .publications-list .content-details { min-width: 0; }
 .publications-list .publication-meta { display: flex; flex-wrap: wrap; gap: 0.2em 0.65em; align-items: baseline; }
-.publications-list .publication-meta a { opacity: 1; }
+.publications-list .publication-meta a:any-link { color: inherit; text-decoration: underline; opacity: 1; position: relative; }
+.publications-list .publication-meta a:hover::before,
+.publications-list .publication-meta a:hover::after { position: absolute; top: 0; }
+.publications-list .publication-meta a:hover::before { content: "["; right: 100%; }
+.publications-list .publication-meta a:hover::after { content: "]"; left: 100%; }
+@media (width > 700px) {
+  .publications-list .content-image + .content-details { padding-top: 4px; }
+}
 @media (max-width: 700px) {
   .publications-list .content-wrapper { flex-direction: column; }
   .publications-list .content-details { padding-left: 0; width: 100%; }
