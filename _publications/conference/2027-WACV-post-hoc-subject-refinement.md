@@ -8,6 +8,7 @@ venue: 'Winter Conference on Applications of Computer Vision (WACV)'
 venue_year: 2027
 paperurl: 'https://arxiv.org/abs/2612.10368'
 projecturl: 'https://qiqigit.github.io/post-hoc-subject-refinement-page/'
+imgalt: 'Reference, generated, and refined images of headphones, a chair, a bubble tea cup, and a drinking glass.'
 imgurl: '/images/publications/wacv_27_subject_refinement.png'
 ---
 

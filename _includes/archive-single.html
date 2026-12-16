@@ -29,7 +29,7 @@
     <div class="content-wrapper" style="display: flex; align-items: flex-start;">
       {% if post.imgurl %}
         <div class="content-image" style="flex-shrink: 0;">
-          <img src="{{ post.imgurl }}" alt="Icon" style="width: 256px; height: auto;">
+          <img src="{{ post.imgurl }}" alt="{{ post.imgalt | default: 'Icon' | escape }}" style="width: 256px; height: auto;">
         </div>
       {% endif %}
       <div class="content-details">
