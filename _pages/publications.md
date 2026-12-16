@@ -20,6 +20,10 @@ author_profile: true
 .publications-list .archive__item-excerpt { font-size: 0.95em; line-height: 1.35; margin: 0.3em 0; }
 .publications-list .content-details > p { font-size: 0.95em; line-height: 1.35; margin: 0.3em 0; }
 .publications-list .publication-meta + p { font-size: 0.875em; padding-top: 4px; }
+.publications-list .publication-meta + p a { color: inherit; text-decoration: none; }
+.publications-list .publication-meta + p a:visited { color: inherit; }
+.publications-list .publication-meta + p a:hover { color: inherit; text-decoration: underline; }
+.publications-list .publication-meta + p a:focus-visible { outline: 2px solid currentColor; outline-offset: 2px; }
 .publications-list .content-wrapper { display: flex; align-items: flex-start; }
 .publications-list .content-details { min-width: 0; }
 .publications-list .publication-meta { display: flex; flex-wrap: wrap; gap: 0.2em 0.65em; align-items: baseline; }
