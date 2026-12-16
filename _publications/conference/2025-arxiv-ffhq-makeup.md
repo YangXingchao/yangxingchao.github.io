@@ -12,4 +12,4 @@ dataseturl: 'https://huggingface.co/datasets/cyberagent/FFHQ-Makeup'
 imgurl: '/images/publications/arxiv_25.jpg'
 ---
 
-**Xingchao Yang***, [Shiori Ueda](https://sh1027.github.io/en), [Yuantian Huang](https://sky24h.github.io/), Tomoya Akiyama, [Takafumi Taketomi](https://taketomitakafumi.sakura.ne.jp/web/en/)
+**Xingchao Yang**, [Shiori Ueda](https://sh1027.github.io/en), [Yuantian Huang](https://sky24h.github.io/), Tomoya Akiyama, [Takafumi Taketomi](https://taketomitakafumi.sakura.ne.jp/web/en/)

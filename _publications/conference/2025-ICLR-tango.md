@@ -13,4 +13,4 @@ imgurl: '/images/publications/iclr_25.jpg'
 award: 'Oral'
 ---
 
-[Haiyang Liu](https://h-liu1997.github.io/), **Xingchao Yang***, Tomoya Akiyama, [Yuantian Huang](https://sky24h.github.io/), Qiaoge Li, [Shigeru Kuriyama](https://www.tut.ac.jp/english/university/faculty/cs/164.html), and [Takafumi Taketomi](https://taketomitakafumi.sakura.ne.jp/web/en/)
+[Haiyang Liu](https://h-liu1997.github.io/), **Xingchao Yang**, Tomoya Akiyama, [Yuantian Huang](https://sky24h.github.io/), Qiaoge Li, [Shigeru Kuriyama](https://www.tut.ac.jp/english/university/faculty/cs/164.html), and [Takafumi Taketomi](https://taketomitakafumi.sakura.ne.jp/web/en/)

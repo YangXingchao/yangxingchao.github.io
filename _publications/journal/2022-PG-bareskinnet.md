@@ -10,4 +10,4 @@ paperurl: 'https://arxiv.org/abs/2209.09029'
 imgurl: '/images/publications/pg_22.jpg'
 ---
 
-**Xingchao Yang*** and [Takafumi Taketomi](https://taketomitakafumi.sakura.ne.jp/web/en/)
+**Xingchao Yang** and [Takafumi Taketomi](https://taketomitakafumi.sakura.ne.jp/web/en/)

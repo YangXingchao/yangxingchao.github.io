@@ -12,4 +12,4 @@ codeurl: 'https://github.com/mapooon/BlendFace'
 imgurl: '/images/publications/iccv_23.jpg'
 ---
 
-[Kaede Shiohara](https://mapooon.github.io/), **Xingchao Yang***, and [Takafumi Taketomi](https://taketomitakafumi.sakura.ne.jp/web/en/)
+[Kaede Shiohara](https://mapooon.github.io/), **Xingchao Yang**, and [Takafumi Taketomi](https://taketomitakafumi.sakura.ne.jp/web/en/)

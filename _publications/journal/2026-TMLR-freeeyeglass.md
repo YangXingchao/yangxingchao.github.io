@@ -11,4 +11,4 @@ projecturl: 'https://moegi161.github.io/freeeyeglass-project/'
 imgurl: '/images/publications/tmlr_26.jpg'
 ---
 
-[Weng Ian Chan](https://moegi161.github.io/), [Yuantian Huang](https://sky24h.github.io/), **Xingchao Yang***, [Fumio Okura](https://fokura.jp/), and [Takafumi Taketomi](https://taketomitakafumi.sakura.ne.jp/web/en/)
+[Weng Ian Chan](https://moegi161.github.io/), [Yuantian Huang](https://sky24h.github.io/), **Xingchao Yang**, [Fumio Okura](https://fokura.jp/), and [Takafumi Taketomi](https://taketomitakafumi.sakura.ne.jp/web/en/)

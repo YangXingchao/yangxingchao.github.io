@@ -12,4 +12,4 @@ dataseturl: 'https://huggingface.co/datasets/lulululululululululu/Bare-Makeup-Sy
 imgurl: '/images/publications/wacv_24.jpg'
 ---
 
-Qianwen Lu, **Xingchao Yang***, [Takafumi Taketomi](https://taketomitakafumi.sakura.ne.jp/web/en/)
+Qianwen Lu, **Xingchao Yang**, [Takafumi Taketomi](https://taketomitakafumi.sakura.ne.jp/web/en/)

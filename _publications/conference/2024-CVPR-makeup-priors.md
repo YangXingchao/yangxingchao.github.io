@@ -12,4 +12,4 @@ codeurl: 'https://github.com/YangXingchao/makeup-priors'
 imgurl: '/images/publications/cvpr_24.jpg'
 ---
 
-**Xingchao Yang***, [Takafumi Taketomi](https://taketomitakafumi.sakura.ne.jp/web/en/), [Yuki Endo](https://www.cgg.cs.tsukuba.ac.jp/~endo/index_en.html), and [Yoshihiro Kanamori](http://kanamori.cs.tsukuba.ac.jp/index.html)
+**Xingchao Yang**, [Takafumi Taketomi](https://taketomitakafumi.sakura.ne.jp/web/en/), [Yuki Endo](https://www.cgg.cs.tsukuba.ac.jp/~endo/index_en.html), and [Yoshihiro Kanamori](http://kanamori.cs.tsukuba.ac.jp/index.html)
