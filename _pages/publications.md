@@ -27,7 +27,7 @@ author_profile: true
 .publications-list .content-wrapper { display: flex; align-items: flex-start; }
 .publications-list .content-details { min-width: 0; }
 .publications-list .publication-meta { display: flex; flex-wrap: wrap; gap: 0.2em 0.65em; align-items: baseline; }
-.publications-list .publication-meta a { opacity: 1; }
+.publications-list .publication-meta a:any-link { color: inherit; text-decoration: underline; opacity: 1; }
 @media (max-width: 700px) {
   .publications-list .content-wrapper { flex-direction: column; }
   .publications-list .content-details { padding-left: 0; width: 100%; }

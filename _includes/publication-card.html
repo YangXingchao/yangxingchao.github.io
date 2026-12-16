@@ -10,7 +10,7 @@
       <p class="publication-meta">
         {% assign year = post.date | date: "%Y" %}
         <strong><i>{{ post.venue_short }} {{ post.venue_year | default: year }}</i></strong>
-        {% if post.award %}<strong>{{ post.award }}</strong>{% endif %}
+        {% if post.award %}<strong><em>{{ post.award }}</em></strong>{% endif %}
         {% if post.projecturl %}<a href="{{ post.projecturl }}">Project</a>{% endif %}
         {% if post.paperurl %}<a href="{{ post.paperurl }}">Paper</a>{% endif %}
         {% if post.codeurl %}<a href="{{ post.codeurl }}">Code</a>{% endif %}
