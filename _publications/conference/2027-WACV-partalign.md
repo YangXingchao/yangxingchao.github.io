@@ -7,7 +7,7 @@ date: 2026-12-16 00:00:00 +0900
 venue_short: 'WACV'
 venue: 'Winter Conference on Applications of Computer Vision (WACV)'
 venue_year: 2027
-imgalt: 'Target video frames above edited frames with the mouth or nose transferred from a reference face.'
+imgalt: 'Four target video frames above the corresponding frames after nose transfer.'
 imgurl: '/images/publications/wacv_27_partalign.jpg'
 ---
 
