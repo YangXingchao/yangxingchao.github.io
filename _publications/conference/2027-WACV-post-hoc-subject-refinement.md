@@ -1,0 +1,14 @@
+---
+title: "Post-Hoc Domain-Specific Subject Refinement for Generated Commercial Imagery"
+collection: publications
+pubtype: publications
+permalink: /publication/conference/2027-WACV-post-hoc-subject-refinement
+date: 2026-12-07
+venue: 'Winter Conference on Applications of Computer Vision (WACV)'
+venue_year: 2027
+paperurl: 'https://arxiv.org/abs/2612.10368'
+projecturl: 'https://qiqigit.github.io/post-hoc-subject-refinement-page/'
+imgurl: '/images/publications/wacv_27_subject_refinement.png'
+---
+
+Qiqi Gao, Jiafeng Mao, **Xingchao Yang**
