@@ -4,6 +4,7 @@ collection: publications
 pubtype: publications
 permalink: /publication/journal/2026-TMLR-freeeyeglass
 date: 2026-7-1
+venue_short: 'TMLR'
 venue: 'Transactions on Machine Learning Research (TMLR)'
 paperurl: 'https://openreview.net/forum?id=6aFRoQcm3H'
 projecturl: 'https://moegi161.github.io/freeeyeglass-project/'

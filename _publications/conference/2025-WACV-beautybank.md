@@ -4,6 +4,7 @@ collection: publications
 pubtype: publications
 permalink: /publication/conference/2024-WACV-beautybank
 date: 2025-2-28
+venue_short: 'WACV'
 venue: 'Winter Conference on Applications of Computer Vision (WACV) , Feb'
 paperurl: 'https://arxiv.org/abs/2411.11231'
 codeurl: 'https://github.com/CyberAgentAILab/BeautyBank'

@@ -4,6 +4,7 @@ collection: publications
 pubtype: publications
 permalink: /publication/conference/2025-arxiv-ffhq-makeup
 date: 2025-8-4
+venue_short: 'arXiv'
 venue: 'Arxiv'
 paperurl: 'https://arxiv.org/abs/2508.03241'
 projecturl: 'https://yangxingchao.github.io/FFHQ-Makeup-page/'

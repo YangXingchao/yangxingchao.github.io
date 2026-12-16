@@ -4,6 +4,7 @@ collection: publications
 pubtype: publications
 permalink: /publication/conference/2025-CVPR-freeuv
 date: 2025-6-11
+venue_short: 'CVPR'
 venue: 'Computer Vision and Pattern Recognition Conference (CVPR), Jun'
 paperurl: 'https://arxiv.org/abs/2503.17197'
 projecturl: 'https://yangxingchao.github.io/FreeUV-page/'

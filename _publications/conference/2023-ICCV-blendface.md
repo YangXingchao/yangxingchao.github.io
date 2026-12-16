@@ -4,6 +4,7 @@ collection: publications
 pubtype: publications
 permalink: /publication/conference/2023-ICCV-blendface
 date: 2023-10-4
+venue_short: 'ICCV'
 venue: 'International Conference on Computer Vision (ICCV), Oct'
 paperurl: 'https://arxiv.org/abs/2307.10854'
 projecturl: 'https://mapooon.github.io/BlendFacePage/'

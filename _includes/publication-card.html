@@ -1,0 +1,22 @@
+<div class="list__item">
+  <article class="archive__item content-wrapper">
+    {% if post.imgurl %}
+      <div class="content-image">
+        <img src="{{ post.imgurl | relative_url }}" alt="{{ post.imgalt | default: '' | escape }}">
+      </div>
+    {% endif %}
+    <div class="content-details">
+      <h2 class="archive__item-title">{{ post.title | escape }}</h2>
+      <p class="publication-meta">
+        {% assign year = post.date | date: "%Y" %}
+        <i>{{ post.venue_short }} {{ post.venue_year | default: year }}</i>
+        {% if post.award %}<strong>{{ post.award }}</strong>{% endif %}
+        {% if post.paperurl %}<a href="{{ post.paperurl }}">Full Text</a>{% endif %}
+        {% if post.projecturl %}<a href="{{ post.projecturl }}">[Project]</a>{% endif %}
+        {% if post.codeurl %}<a href="{{ post.codeurl }}">[Code]</a>{% endif %}
+        {% if post.dataseturl %}<a href="{{ post.dataseturl }}">[Dataset]</a>{% endif %}
+      </p>
+      {{ post.content }}
+    </div>
+  </article>
+</div>

@@ -4,6 +4,7 @@ collection: publications
 pubtype: publications
 permalink: /publication/conference/2024-CVPR-makeup-priors
 date: 2024-6-17
+venue_short: 'CVPR'
 venue: 'Computer Vision and Pattern Recognition Conference (CVPR), Jun'
 paperurl: 'https://arxiv.org/abs/2403.17761'
 projecturl: 'https://yangxingchao.github.io/makeup-priors-page/'

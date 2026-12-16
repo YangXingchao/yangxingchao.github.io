@@ -4,6 +4,7 @@ collection: publications
 pubtype: publications
 permalink: /publication/conference/2025-ICLR-tango
 date: 2025-5-19
+venue_short: 'ICLR'
 venue: 'International Conference on Learning Representations (ICLR), May'
 paperurl: 'https://arxiv.org/abs/2410.04221'
 projecturl: 'https://pantomatrix.github.io/TANGO/'
