@@ -13,4 +13,4 @@ imgalt: 'Reference, generated, and refined images of headphones, a chair, a bubb
 imgurl: '/images/publications/wacv_27_subject_refinement.png'
 ---
 
-Qiqi Gao, Jiafeng Mao, **Xingchao Yang**
+Qiqi Gao, [Jiafeng Mao](https://ut-mao.github.io/), **Xingchao Yang**
