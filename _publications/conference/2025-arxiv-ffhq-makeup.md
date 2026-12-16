@@ -8,7 +8,6 @@ venue_short: 'arXiv'
 venue: 'Arxiv'
 paperurl: 'https://arxiv.org/abs/2508.03241'
 projecturl: 'https://yangxingchao.github.io/FFHQ-Makeup-page/'
-codeurl: 'https://github.com/YangXingchao/FFHQ-Makeup'
 dataseturl: 'https://huggingface.co/datasets/cyberagent/FFHQ-Makeup'
 imgurl: '/images/publications/arxiv_25.jpg'
 ---
