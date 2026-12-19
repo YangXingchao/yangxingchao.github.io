@@ -7,6 +7,7 @@ date: 2026-12-16 00:00:00 +0900
 venue_short: 'WACV'
 venue: 'Winter Conference on Applications of Computer Vision (WACV)'
 venue_year: 2027
+projecturl: 'https://moegi161.github.io/partalign-project/'
 imgalt: 'Three target video frames above their nose-transfer results, with the nose reference at lower left.'
 imgurl: '/images/publications/wacv_27_partalign.jpg'
 ---
